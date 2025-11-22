@@ -1,0 +1,16 @@
+
+*{
+	box-sizing: border-box;
+}
+body{
+	margin: 0;
+}
+.container{
+	padding: 1% 10%;
+}
+.tab-body{
+	display:none;
+}
+.tab-body.active{
+	display: block;
+}
